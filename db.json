@@ -1,0 +1,18 @@
+{
+  "students": [
+    {
+      "id": "c4a8",
+      "name": "Sarthak Tiwari",
+      "marks": "89",
+      "grade": "A+",
+      "section": "D"
+    },
+    {
+      "id": "20c9",
+      "name": "Ayush Chaudhary",
+      "marks": "94",
+      "grade": "O",
+      "section": "B"
+    }
+  ]
+}
